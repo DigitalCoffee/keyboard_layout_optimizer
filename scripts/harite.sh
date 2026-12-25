@@ -4,7 +4,7 @@ BIN="${1:-optimize_sa}"
 echo $BIN
 cargo build --release --bin $BIN
 
-LAYOUT="fxkswyhtomcalignurvebpjd"
+LAYOUT="qugjks'vmew-orlpbafh=tyxzicdn"
 
 CMD="./target/release/$BIN -l config/keyboard/harite.yml"
 
